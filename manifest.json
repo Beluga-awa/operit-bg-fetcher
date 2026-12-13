@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "toolpkg_id": "com.operit.bg_fetcher",
+  "version": "1.0.0",
+  "api_version": "1.0.0",
+  "requires": [],
+  "author": ["Operit Extension"],
+  "main": "main.js",
+  "display_name": {
+    "zh": "涩图背景Fetcher",
+    "en": "BG Fetcher"
+  },
+  "description": {
+    "zh": "进入 Operit 自动联网抓取图片并设为应用背景，支持模块总开关、R18 开关与立即更换；内置多 API 轮换与 R18 分级过滤。",
+    "en": "Auto-fetch an image on entering Operit and apply as background, with master switch, R18 toggle and instant refresh; multi-API fallback and R18 gating."
+  },
+  "subpackages": [
+    {
+      "id": "bg_fetcher",
+      "entry": "packages/bg_fetcher.js",
+      "enabled_by_default": true,
+      "display_name": {
+        "zh": "涩图背景核心",
+        "en": "BG Fetcher Core"
+      },
+      "description": {
+        "zh": "联网抓图、落盘并设为应用背景",
+        "en": "Fetch, save and apply image as background"
+      }
+    }
+  ],
+  "resources": []
+}
